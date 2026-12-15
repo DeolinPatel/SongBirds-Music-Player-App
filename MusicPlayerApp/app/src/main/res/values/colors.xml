@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_blue">#FF000000</color>
+    <color name="light_blue">#FFFFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="card_bg_color">#80000000</color>
+    <color name="btn_item_bg_color">#4DFFFFFF</color>
+    <color name="gradient_start">#6A11CB</color>
+    <color name="gradient_end">#2575FC</color>
+    <color name="dark_gradient_start">#1a043d</color>
+    <color name="dark_gradient_end">#0d2652</color>
+</resources>

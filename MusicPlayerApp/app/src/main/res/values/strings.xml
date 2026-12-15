@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Songbirds</string>
+    <string-array name="search_filters">
+        <item>All</item>
+        <item>Song Title</item>
+        <item>Artist Name</item>
+        <item>Genre</item>
+        <item>Mood</item>
+    </string-array>
+</resources>

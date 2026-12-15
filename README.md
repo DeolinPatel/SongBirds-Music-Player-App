@@ -15,9 +15,11 @@ Currently working towards publishing the application on the Google Play Store an
 ## How to download:
 note: This application for now is only available for android devices.
 
-Step 1: In the files, find a file labelled: "Songbirds.apk"
-Step 2: 
-Step 3: Make sure to have fun
+- Step 1: In the files, find a file labelled: "Songbirds.apk"
+- Step 2: Click the three dot icon and press download
+- Step 3: Some devices block this app, but note this app is tested and checked using the github actions. Contains 0% of chance of viruses.
+- Step 4: Allow the device to download if asked to " Download may contain device."
+- Step 3: Make sure to have fun
 
 ## Issues and Feedback
 Found any issues or changes that could work,
